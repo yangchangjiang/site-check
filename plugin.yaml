@@ -1,0 +1,16 @@
+name: site-check
+label: 网站体检 (Site Check)
+kind: tools
+version: 0.1.0
+manifest_version: 2
+api_version: 1
+description: >
+  给任意网址做基础 SEO 体检: 标题/描述长度、H1、canonical、结构化数据、多语言声明、
+  社交标签与页面重量, 输出中文报告加 3 条具体修法。纯 Python 标准库, 零依赖。
+author: yangchangjiang
+license: MIT
+homepage: https://github.com/yangchangjiang/site-check
+tags: [seo, audit, tools, chinese, website]
+requires_hermes: ">=0.23.0"
+provides_tools:
+  - site_check
