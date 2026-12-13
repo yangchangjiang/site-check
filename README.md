@@ -29,6 +29,18 @@ site_check(url="https://example.com")
 
 报告底部给 3 条按优先级排序的修法。
 
+## 实战案例
+
+这套体检逻辑的作者同时运营着一批免费在线工具站，日常拿它做自检：
+
+| 网站 | 说明 |
+|---|---|
+| [soundtool.tools](https://soundtool.tools/) | 免费在线音频工具（68 个工具，14 语言） |
+| [editvideo.tools](https://editvideo.tools/) | 免费在线视频编辑器（压缩/裁剪/剪辑，无水印） |
+| [videoprompts.tools](https://videoprompts.tools/) | 免费 AI 视频提示词生成器（文生视频提示词 / 视频转提示词） |
+
+> 你也可以把 `site_check` 直接跑在任意网址上，报告自带修法清单。
+
 ## 说明
 
 - 只支持 HTML 网页；PDF/API 返回会明确报错
