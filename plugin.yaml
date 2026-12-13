@@ -1,6 +1,6 @@
 name: site-check
 label: 网站体检 (Site Check)
-kind: tools
+kind: standalone
 version: 0.1.0
 manifest_version: 2
 api_version: 1
